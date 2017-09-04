@@ -16,3 +16,8 @@ O endereço base para o acesso da API Mapa OSC é a seguinte base:
 [https://www.mapaosc.ipea.gov.br:8383/api](https://www.mapaosc.ipea.gov.br:8383/api)
 
 Os serviços disponíveis na API são acessíveis por meio deste endereço juntamente com a rota específica do serviço – disposta após este endereço base – enviados via o método do HTTP especificado para o serviço.
+
+## Sumário
+A documentação está divididas nas seguintes seções:
+
+* [Terminologia](https://github.com/Plataformas-Cidadania/portalosc/wiki/Terminologia)
