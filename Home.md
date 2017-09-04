@@ -21,3 +21,4 @@ Os serviços disponíveis na API são acessíveis por meio deste endereço junta
 A documentação está divididas nas seguintes seções:
 
 * [Terminologia](https://github.com/Plataformas-Cidadania/portalosc/wiki/Terminologia)
+* [Instalação](https://github.com/Plataformas-Cidadania/portalosc/wiki/Instala%C3%A7%C3%A3o)
