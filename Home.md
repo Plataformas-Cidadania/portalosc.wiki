@@ -18,7 +18,7 @@ O endereço base para o acesso da API Mapa OSC é a seguinte base:
 Os serviços disponíveis na API são acessíveis por meio deste endereço juntamente com a rota específica do serviço – disposta após este endereço base – enviados via o método do HTTP especificado para o serviço.
 
 ## Sumário
-A documentação está divididas nas seguintes seções:
+A documentação está dividida nas seguintes seções:
 
 * [1. Terminologia](https://github.com/Plataformas-Cidadania/portalosc/wiki/1.-Terminologia)
 * [2. Instalação](https://github.com/Plataformas-Cidadania/portalosc/wiki/2.-Instala%C3%A7%C3%A3o)
