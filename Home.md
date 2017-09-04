@@ -22,3 +22,5 @@ A documentação está divididas nas seguintes seções:
 
 * [1. Terminologia](https://github.com/Plataformas-Cidadania/portalosc/wiki/1.-Terminologia)
 * [2. Instalação](https://github.com/Plataformas-Cidadania/portalosc/wiki/2.-Instala%C3%A7%C3%A3o)
+* [3. Transmissão e Formatação de Dados](https://github.com/Plataformas-Cidadania/portalosc/wiki/3.-Transmiss%C3%A3o-e-Formata%C3%A7%C3%A3o-de-Dados)
+* [4. Segurança](https://github.com/Plataformas-Cidadania/portalosc/wiki/4.-Seguran%C3%A7a)
