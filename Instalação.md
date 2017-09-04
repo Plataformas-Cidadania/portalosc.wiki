@@ -24,11 +24,15 @@ Nesta seção é apresentada um rápido tutorial de instalação das ferramentas
 
 ### Apache HTTP Server
 A instalação pode ser realizada utilizando o seguinte comando:
+
 `sudo apt-get install apache2`
 
 ### PHP 7.0
 A instalação pode ser realizada utilizando os seguintes comandos:
-`sudo apt-get install python-software- properties`
-`sudo add-apt- repository ppa:ondrej/php`
-`sudo apt-get update`
-`sudo apt-get install php7.0`
+
+`
+sudo apt-get install python-software- properties
+sudo add-apt- repository ppa:ondrej/php
+sudo apt-get update
+sudo apt-get install php7.0
+`
