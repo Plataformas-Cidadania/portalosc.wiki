@@ -38,3 +38,32 @@ sudo add-apt- repository ppa:ondrej/php
 sudo apt-get update
 sudo apt-get install php7.0
 ```
+
+### PostgreSQL 9.6
+A instalação pode ser realizada utilizando o seguinte comando:
+
+```sh
+sudo apt-get install postgresql-9.6 postgresql-contrib
+```
+
+### PostGIS 2.1
+A instalação pode ser realizada utilizando o seguinte comando:
+
+```sh
+sudo apt-get install postgis postgresql-9.3-postgis-2.1
+```
+
+### Instalação de Pacotes do Linux
+Além destas ferramentas, em ambientes Linux, há a dependência da instalação de alguns pacotes. A seguir estão estas dependências com os comandos necessários para as instalações:
+
+```sh
+sudo apt-get install curl
+sudo apt-get install libapache2-mod-php7.0
+sudo apt-get install php7.0-pgsql
+sudo apt-get install php7.0-cli
+sudo apt-get install php7.0-cgi
+sudo apt-get install php7.0-curl
+sudo apt-get install php7.0-json
+sudo apt-get install php7.0-mcrypt
+sudo apt-get install php7.0-mbstring
+```
