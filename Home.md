@@ -25,3 +25,4 @@ A documentação está dividida nas seguintes seções:
 * [3. Transmissão e Formatação de Dados](https://github.com/Plataformas-Cidadania/portalosc/wiki/3.-Transmiss%C3%A3o-e-Formata%C3%A7%C3%A3o-de-Dados)
 * [4. Segurança](https://github.com/Plataformas-Cidadania/portalosc/wiki/4.-Seguran%C3%A7a)
 * [5. Métodos de Requisição HTTP](https://github.com/Plataformas-Cidadania/portalosc/wiki/5.-M%C3%A9todos-de-Requisi%C3%A7%C3%A3o-HTTP)
+* [6. Códigos de Status HTTP](https://github.com/Plataformas-Cidadania/portalosc/wiki/6.-C%C3%B3digos-de-Status-HTTP)
